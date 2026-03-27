@@ -30,7 +30,7 @@ Blood Bank Donation System is a php based web project with both admin and user l
 
 10. After importing successfully.
 
-11. Open any browser and type http://localhost/BDMS/home.php to open User layout.
+11. Open any browser and type http://localhost/BDMS/index.php to open User layout.
      
 # Admin Panel
    Open any browser and type http://localhost/BDMS/admin/login.php to open Admin Login Panel.
